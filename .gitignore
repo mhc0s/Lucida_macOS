@@ -1,0 +1,47 @@
+# Lucida macOS v1.1: dependencies and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS and editor state
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+
+# Local preferences and secrets
+settings.json
+.env
+.env.*
+!.env.example
+*cookies*.json
+*storage_state*.json
+*session_state*.json
+*.key
+*.pem
+
+# Downloaded audio; never publish media files from this kit
+*.flac
+*.mp3
+*.m4a
+*.wav
+*.aiff
+*.aac
+*.ogg
+*.opus
+*.alac
+
+# Generated files and outputs
+Downloads/
+downloads/
+output/
+outputs/
+Playlists/
+*.log
+*.tmp
+*.bak
